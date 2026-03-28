@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Rashmi ❤️ - A Love Story</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💖</text></svg>" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💖</text></svg>">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preload" href="pal-pal.mp3" as="audio">
+</head>
+<body>
+  
+<!-- INTRO SCREEN -->
+<main id="intro" class="center" role="banner" aria-label="Welcome message">
+  <button onclick="start()" aria-label="Start the love message experience">Click to Start 💫</button>
+</main>
+
+<!-- MAIN CONTENT -->
+<main id="main" class="hidden center" role="main" aria-label="Love messages">
+  <h1 id="text" aria-live="polite"></h1>
+  <div class="controls">
+    <button id="autoBtn" onclick="toggleAuto()" aria-label="Toggle auto-advance">▶️ Auto</button>
+    <button id="musicBtn" onclick="toggleMusic()" aria-label="Toggle romantic music">🎵 Music</button>
+    <button id="nextBtn" onclick="next()" aria-label="Next message">Next ➡️</button>
+  </div>
+</main>
+
+<!-- FINAL SCREEN -->
+<section id="final" class="hidden center" role="contentinfo" aria-label="Final love declaration">
+  <h1 class="love">Rashmi ❤️</h1>
+  <p aria-label="Heartfelt message">You are the light of my life, my eternal love, the best thing that ever happened to me. Forever yours.</p>
+  <div class="hearts" aria-hidden="true"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
